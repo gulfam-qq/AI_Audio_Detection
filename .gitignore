@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv_ai_voice/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+
+# PyCharm
+.idea/
+
+# Coverage
+htmlcov/
+.coverage
+
+# Mac files
+*.swp
+
+# Misc
+*.pyc
+
+# Model and dataset artifacts
+*.pkl
+*.joblib
+dataset/**/*.wav
+dataset/**/*.mp3
